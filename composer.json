@@ -1,0 +1,15 @@
+{
+    "name": "nodecode-ai/matomo-plugin-nodecode",
+    "description": "Matomo AI Providers plugin for Nodecode (Cyber v1 & Decide v1)",
+    "type": "matomo-plugin",
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://nodecode.ai/",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Piwik\\Plugins\\Nodecode\\": ""
+        }
+    }
+}

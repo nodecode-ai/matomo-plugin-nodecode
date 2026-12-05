@@ -1,0 +1,46 @@
+{
+    "name": "Nodecode",
+    "version": "0.1.0",
+    "description": "Connect Matomo AI Providers to Nodecode (Cyber v1 & Decide v1), an EU-based Zero Data Retention AI API.",
+    "theme": false,
+    "keywords": [
+        "ai",
+        "llm",
+        "cyber",
+        "privacy",
+        "zero-data-retention",
+        "zdr",
+        "gdpr",
+        "openai-compatible",
+        "nodecode"
+    ],
+    "license": "GPL-3.0+",
+    "homepage": "https://nodecode.ai/",
+    "category": "integration",
+    "require": {
+        "matomo": ">=5.13.0,<7.0.0-b1",
+        "php": ">=8.1.0"
+    },
+    "authors": [
+        {
+            "name": "Foresight Labs",
+            "email": "hi+ops@nodecode.ai",
+            "homepage": "https://nodecode.ai/"
+        }
+    ],
+    "support": {
+        "email": "hi+ops@nodecode.ai",
+        "issues": "https://github.com/nodecode-ai/matomo-plugin-nodecode/issues",
+        "source": "https://github.com/nodecode-ai/matomo-plugin-nodecode",
+        "docs": "https://nodecode.ai/docs/cyber"
+    },
+    "archive": {
+        "exclude": [
+            "/composer.json",
+            "/phpunit.xml",
+            "/scripts"
+        ]
+    },
+    "onpremise-compatible": true,
+    "wordpress-compatible": false
+}

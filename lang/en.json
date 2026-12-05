@@ -1,0 +1,6 @@
+{
+    "Nodecode": {
+        "PluginDescription": "Connect Matomo AI Providers to Nodecode (Cyber v1 & Decide v1), an EU-based Zero Data Retention AI API.",
+        "DefaultModelDescription": "Default model: nodecode-cyber-v1 (Zero Data Retention, EU-based)"
+    }
+}
