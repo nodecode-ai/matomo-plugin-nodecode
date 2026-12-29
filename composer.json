@@ -3,7 +3,7 @@
     "description": "Matomo AI Providers plugin for Nodecode (Cyber v1 & Decide v1)",
     "type": "matomo-plugin",
     "license": "GPL-3.0-or-later",
-    "homepage": "https://nodecode.ai/",
+    "homepage": "https://nodecode.ai/cyber",
     "require": {
         "php": ">=8.1"
     },
