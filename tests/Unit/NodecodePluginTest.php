@@ -49,7 +49,7 @@ class NodecodePluginTest extends TestCase
         $this->assertMatchesRegularExpression('/^\d+\.\d+\.\d+$/', $manifest['version']);
         $this->assertLessThanOrEqual(150, strlen($manifest['description']));
         $this->assertContains($manifest['license'], ['GPL-3.0+', 'GPL-3.0', 'BSD AND GPL-3.0+', 'GPL-2.0-only', 'GPL-2.0+', 'MIT']);
-        $this->assertSame('https://nodecode.ai/', $manifest['homepage']);
+        $this->assertSame('https://nodecode.ai/cyber', $manifest['homepage']);
         $this->assertArrayHasKey('matomo', $manifest['require']);
         $this->assertStringContainsString('>=', $manifest['require']['matomo']);
         $this->assertStringContainsString('<', $manifest['require']['matomo']);

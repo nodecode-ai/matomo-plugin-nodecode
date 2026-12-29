@@ -1,6 +1,6 @@
 {
     "name": "Nodecode",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Connect Matomo AI Providers to Nodecode (Cyber v1 & Decide v1), an EU-based Zero Data Retention AI API.",
     "theme": false,
     "keywords": [
@@ -15,7 +15,7 @@
         "nodecode"
     ],
     "license": "GPL-3.0+",
-    "homepage": "https://nodecode.ai/",
+    "homepage": "https://nodecode.ai/cyber",
     "category": "integration",
     "require": {
         "matomo": ">=5.13.0,<7.0.0-b1",

@@ -24,7 +24,7 @@ $fetch = static function (string $url, array $headers = []): array {
     return [(int) ($m[1] ?? 0), $body];
 };
 
-[$statusPub, $bodyPub] = $fetch('https://api.nodecode.ai/v1/models', ['User-Agent: Matomo-Nodecode-Smoke/0.1.0']);
+[$statusPub, $bodyPub] = $fetch('https://api.nodecode.ai/v1/models', ['User-Agent: Matomo-Nodecode-Smoke/0.1.1']);
 if ($statusPub !== 200) {
     fwrite(STDERR, "FAIL: public GET /v1/models returned HTTP {$statusPub}\n");
     exit(1);
@@ -46,7 +46,7 @@ if (in_array('nodecode-image-v1', $chatModels, true)) {
 }
 
 [$statusBad, $bodyBad] = $fetch('https://api.nodecode.ai/v1/models', [
-    'User-Agent: Matomo-Nodecode-Smoke/0.1.0',
+    'User-Agent: Matomo-Nodecode-Smoke/0.1.1',
     'Authorization: Bearer sk-nc-invalid-smoke-key',
 ]);
 if ($statusBad !== 401) {
